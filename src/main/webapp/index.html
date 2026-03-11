@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Movie Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Movie Management System</h1>
+
+    <h2>Add Movie</h2>
+    <form action="AddServlet" method="post">
+        <p>Title: <input type="text" name="title"></p>
+        <p>Genre: <input type="text" name="genre"></p>
+        <p>Rating: <input type="text" name="rating"></p>
+        <input type="submit" value="Add Movie">
+    </form>
+
+    <hr>
+
+    <h2>View All Movies</h2>
+    <form action="ViewServlet" method="get">
+        <input type="submit" value="View Movies">
+    </form>
+
+    <hr>
+
+    <h2>Edit Movie</h2>
+    <form action="EditServlet">
+        <p>Movie Id: <input type="text" name="id"></p>
+        <input type="submit" value="Edit Movie">
+    </form>
+
+    <hr>
+
+    <h2>Delete Movie</h2>
+    <form action="DeleteServlet">
+        <p>Movie Id: <input type="text" name="id"></p>
+        <input type="submit" value="Delete Movie">
+    </form>
+</div>
+</body>
+</html>
